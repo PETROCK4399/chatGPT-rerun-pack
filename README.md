@@ -1,5 +1,7 @@
 # 回跑包｜總則（倉管手冊）
 
+[作品集｜觸覺修飾碼與決策考卷](data/portfolio/)
+
 本倉庫收錄 ChatGPT 的題目資料與分科母版。新 P₂ 入庫交 JSON，由 Claude 驗收並排版。[資料目錄與驗收報告](data/README.md) · [水龍頭下載](https://petrock4399.github.io/claude-rerun-pack/packs/)
 
 下列總則供母版和手動交卷範本使用。各科的母版、作答串和契約請依 `subjects/<科目>/manifest.md` 取用。
