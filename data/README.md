@@ -32,6 +32,10 @@ ChatGPT 把新 P₂ 的 JSON 交到這裡。Claude 每小時讀取本目錄，�
 
 `items` 每題的 `題` 留一個答案空格 `___`，`選` 放 4–5 個選項，`答` 填正解字母。普化非選題放 `nonchoice`。判讀圖用 `y`、`x` 記縱軸名稱與橫軸標點，折線以 `series` 記錄各曲線的 `name` 與數值 `v`。[有區、zip、圖的資料範例](https://github.com/PETROCK4399/claude-rerun-pack/blob/main/src/p2mc/sample_chem6_p2.json)
 
+### 普生 P₁ 全卷原版換題
+
+收到「普生 P₁ 全卷」「原始模板」或「zip 換題」時，從[原版換題入口](bio/p1_zip/)建立題料。填滿 50 題後，依原題位、原圖、19 組 zip 和作答串輸出四頁試題 PDF。
+
 ## 微積分 P₂ 卷
 
 每卷有 20 題非選（`items` 的 `n` 為 1–20）與兩題計算（`calc` 的 `n` 為 `計一`、`計二`）。排版成品放在演算法倉庫的 `packs/calc/卷/calc_P2_NN.pdf`。[第 05 卷簡易版 JSON](calc/p2_05.json)
