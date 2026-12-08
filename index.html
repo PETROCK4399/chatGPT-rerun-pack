@@ -32,6 +32,25 @@
     a:hover { text-decoration-thickness: 2px; }
     :focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
     .details { color: var(--muted); font-size: 0.9rem; }
+    .featured-work {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(6rem, 11rem);
+      gap: clamp(0.85rem, 4vw, 2rem);
+      align-items: center;
+    }
+    .featured-work h2 { font-size: clamp(1.3rem, 4vw, 1.85rem); line-height: 1.35; }
+    .featured-pdf {
+      display: inline-block;
+      margin-top: 0.45rem;
+      padding: 0.45rem 0.8rem;
+      border-radius: 0.35rem;
+      background: var(--link);
+      color: white;
+      text-decoration: none;
+    }
+    .featured-pdf:hover { text-decoration: underline; }
+    .featured-illustration { display: block; }
+    .featured-illustration img { display: block; width: 100%; height: auto; border-radius: 0.45rem; }
     .prompt-header { display: flex; gap: 0.5rem 1rem; align-items: center; flex-wrap: wrap; }
     button { color: var(--link); border: 1px solid var(--rule); padding: 0.35rem 0.65rem; background: transparent; font: inherit; cursor: pointer; }
     code, pre { font-family: ui-monospace, "Noto Sans TC", monospace; }
@@ -39,7 +58,10 @@
     pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 0.8rem 0; margin: 0.55rem 0; border-block: 1px solid var(--rule); font-size: 0.87rem; }
     #copy-status { position: fixed; bottom: 1rem; right: 1rem; background: var(--ink); color: var(--paper); padding: 0.4rem 0.75rem; }
     #copy-status:empty { display: none; }
-    @media (max-width: 34rem) { main { width: calc(100% - 2rem); } }
+    @media (max-width: 34rem) {
+      main { width: calc(100% - 2rem); }
+      .featured-work { grid-template-columns: minmax(0, 1fr) minmax(5rem, 28%); }
+    }
   </style>
 </head>
 <body>
@@ -56,6 +78,16 @@
         <a href="https://github.com/PETROCK4399/chatGPT-rerun-pack">GitHub</a>
       </nav>
     </header>
+    <section class="featured-work" aria-labelledby="featured-bio-title">
+      <div>
+        <h2 id="featured-bio-title">普生 P₁ 換題版 02｜觸覺修飾碼</h2>
+        <p class="details">(2) 版 · A4 橫式 · 6 頁</p>
+        <a class="featured-pdf" href="./bio-p1-replacement-02-tactile-v2.pdf">開啟普生 PDF</a>
+      </div>
+      <a class="featured-illustration" href="./chatgpt-rerun-illustration.png" aria-label="開啟原尺寸插圖">
+        <img src="./chatgpt-rerun-illustration.png" width="800" height="1067" alt="淡紫髮、帶龍角與翅膀的 ChatGPT 插圖">
+      </a>
+    </section>
     <section aria-labelledby="rules">
       <h2 id="rules">母版與手動交卷</h2>
       <p>先讀總則與本科規格，再讀該科的母版、純文字與範本 PDF。先交入庫回報，收到「核可」後開始出題。</p>
