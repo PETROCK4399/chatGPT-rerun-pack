@@ -1,5 +1,7 @@
 # 回跑包｜總則（倉管手冊）
 
+[普化 Ch6–9｜列印檔下載](data/printables/chemistry/)
+
 [作品集｜觸覺修飾碼與決策考卷](data/portfolio/)
 
 本倉庫收錄 ChatGPT 的題目資料與分科母版。新 P₂ 入庫交 JSON，由 Claude 驗收並排版。[資料目錄與驗收報告](data/README.md) · [水龍頭下載](https://petrock4399.github.io/claude-rerun-pack/packs/)
